@@ -1,0 +1,28 @@
+{
+  "gallery": [
+    { "id": 1, "url": "https://picsum.photos/id/1015/600/400", "caption": "A calm lake surrounded by mountains." },
+    { "id": 2, "url": "https://picsum.photos/id/1025/600/400", "caption": "A majestic parrot in close-up." },
+    { "id": 3, "url": "https://picsum.photos/id/1040/600/400", "caption": "A scenic forest path with sunlight shining through." },
+    { "id": 4, "url": "https://picsum.photos/id/1062/600/400", "caption": "A beautiful beach with turquoise water." },
+    { "id": 5, "url": "https://picsum.photos/id/1084/600/400", "caption": "A snowy mountain peak under a clear sky." },
+    { "id": 6, "url": "https://picsum.photos/id/1074/600/400", "caption": "A city skyline during golden hour." },
+    { "id": 7, "url": "https://picsum.photos/id/1003/600/400", "caption": "A waterfall cascading down rocky cliffs." },
+    { "id": 8, "url": "https://picsum.photos/id/1011/600/400", "caption": "A dog running happily through a field." },
+    { "id": 9, "url": "https://picsum.photos/id/1024/600/400", "caption": "A close-up portrait of a majestic lion." },
+    { "id": 10, "url": "https://picsum.photos/id/1035/600/400", "caption": "A desert landscape with sand dunes." },
+    { "id": 11, "url": "https://picsum.photos/id/1049/600/400", "caption": "A bridge over a river surrounded by forest." },
+    { "id": 12, "url": "https://picsum.photos/id/1056/600/400", "caption": "A farmer’s field with golden crops at sunset." },
+    { "id": 13, "url": "https://picsum.photos/id/1068/600/400", "caption": "A close-up of colorful tulip flowers." },
+    { "id": 14, "url": "https://picsum.photos/id/1076/600/400", "caption": "A night city street with glowing lights." },
+    { "id": 15, "url": "https://picsum.photos/id/1080/600/400", "caption": "A mountain range reflected in a lake." },
+    { "id": 16, "url": "https://picsum.photos/id/1081/600/400", "caption": "A serene countryside road surrounded by trees." },
+    { "id": 17, "url": "https://picsum.photos/id/1082/600/400", "caption": "A snowy forest with tall pine trees." },
+    { "id": 18, "url": "https://picsum.photos/id/1083/600/400", "caption": "A close-up of fresh strawberries." },
+   
+    { "id": 21, "url": "https://picsum.photos/id/109/600/400", "caption": "A winding mountain road." },
+    { "id": 22, "url": "https://picsum.photos/id/110/600/400", "caption": "A peaceful meadow with wildflowers." },
+    { "id": 23, "url": "https://picsum.photos/id/111/600/400", "caption": "A city square with historic architecture." },
+    { "id": 24, "url": "https://picsum.photos/id/112/600/400", "caption": "A fisherman casting a net at sunrise." },
+    { "id": 25, "url": "https://picsum.photos/id/113/600/400", "caption": "A snowy cabin in the mountains." }
+  ]
+}

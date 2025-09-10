@@ -1,0 +1,28 @@
+.outdiv{
+    display: grid;
+    grid-template-columns: 1fr 1fr  1fr;
+    gap: 50px;
+ inset: 0;
+ 
+   
+}
+.cards{
+    border: 1px solid black;
+    width: 300px;
+    height: 300px;
+     display: flex;
+  flex-direction: column; 
+  overflow: hidden;
+  background-color: aquamarine;
+  
+}
+body{
+
+    color: black;
+}
+.pic{
+    width: 100%;
+         
+  object-fit: cover;
+}
+h2{color: white;}
